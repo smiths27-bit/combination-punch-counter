@@ -1,0 +1,106 @@
+:root {
+    --color-primary: #007bff;   /* Blue */
+    --color-success: #28a745;   /* Green */
+    --color-warning: #ffc107;   /* Orange/Yellow */
+    --color-danger: #dc3545;    /* Red */
+    --color-text: #333333;
+    --color-white: #ffffff;
+    --card-bg: rgba(255, 255, 255, 0.95);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Ensure this path is correct relative to your CSS file */
+    background-image: url(/assets/images/boxing-gloves.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.counter-container {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+}
+
+h1 {
+    margin-top: 0;
+    color: var(--color-text);
+    font-size: 1.8rem;
+}
+
+h2 {
+    font-size: 4rem;
+    margin: 10px 0 30px 0;
+    color: var(--color-text);
+    font-weight: 800;
+}
+
+/* --- GRID LAYOUT --- */
+.button-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two equal columns */
+    gap: 15px; /* Space between buttons */
+    margin-bottom: 20px;
+}
+
+/* Button Base Styles */
+.btn {
+    border: none;
+    padding: 15px;
+    color: var(--color-white);
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: transform 0.1s ease, filter 0.2s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.btn:hover {
+    filter: brightness(1.1); /* Makes any color slightly brighter */
+}
+
+/* Color Variants */
+.btn-primary {
+    background-color: var(--color-primary);
+}
+
+.btn-success {
+    background-color: var(--color-success);
+}
+
+.btn-warning {
+    background-color: var(--color-warning);
+    color: #333; /* Dark text for better contrast on yellow */
+}
+
+.btn-danger {
+    background-color: var(--color-danger);
+}
+
+#save-el {
+    font-weight: bold;
+    color: var(--color-text);
+    margin-top: 0;
+    font-size: 1rem;
+}
